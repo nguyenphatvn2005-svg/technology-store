@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tất cả sản phẩm</title>
+    <link rel="stylesheet" href="../CSS/main-clean.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <section class="top-nav" aria-label="Thanh điều hướng chính">
+          <a href="index.html" class="logo">
+            <img src="../images/LogoReal.jpg" alt="Technova logo" />
+            <span>Technova</span>
+          </a>
+
+          <form class="search-box" onsubmit="return false;">
+            <input
+              type="text"
+              placeholder="Bạn tìm gì..."
+              aria-label="Tìm kiếm sản phẩm"
+            />
+          </form>
+
+          <div class="nav-actions">
+            <a href="#"><i class="fa-solid fa-user"></i> Đăng nhập</a>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a>
+          </div>
+        </section>
+
+        <section class="bottom-nav" aria-label="Danh mục sản phẩm">
+          <a href="products.html?category=phone">Điện thoại</a>
+          <a href="products.html?category=tablet">Máy tính bảng</a>
+          <a href="products.html?category=laptop">Laptop</a>
+          <a href="products.html?category=ipad">iPad</a>
+          <a href="products.html?category=audio">Tai nghe</a>
+          <a href="products.html?category=accessory">Phụ kiện</a>
+          <a href="products.html?category=watch">Đồng hồ</a>
+          <a href="products.html?category=printer">Màn hình, máy in</a>
+        </section>
+      </nav>
+    </header>
+
+    <main class="products-page">
+      <section class="products-banner">
+        <img src="../images/banner3.jpg" alt="Banner sản phẩm" />
+      </section>
+
+      <section class="products-content">
+        <section class="products-main">
+          <div class="brand-tabs"></div>
+
+          <div class="products-toolbar">
+            <h1 class="products-title">Tất cả sản phẩm</h1>
+
+            <label>
+              Sắp xếp theo:
+              <select class="sort-select">
+                <option value="recommend">Khuyến nghị</option>
+
+                <option value="price-asc">Giá thấp đến cao</option>
+
+                <option value="price-desc">Giá cao đến thấp</option>
+              </select>
+            </label>
+          </div>
+
+          <section class="all-products"></section>
+        </section>
+
+        <aside class="filter-sidebar">
+          <h2>Bộ lọc</h2>
+          <p>Điều chỉnh tìm kiếm của bạn</p>
+
+          <div class="filter-group">
+            <h3>Khoảng giá</h3>
+
+            <div class="price-slider">
+              <input
+                id="max-price"
+                type="range"
+                min="5000000"
+                max="200000000"
+                value="200000000"
+              />
+
+              <input
+                id="min-price"
+                type="range"
+                min="5000000"
+                max="200000000"
+                value="5000000"
+              />
+            </div>
+
+            <div class="price-box">
+              <div class="price-value">
+                <span>Min (đ)</span>
+                <strong id="min-price-text"> 5.000.000 </strong>
+              </div>
+
+              <div class="price-value">
+                <span>Max (đ)</span>
+                <strong id="max-price-text"> 200.000.000 </strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>Dung lượng</h3>
+
+            <label
+              ><input type="checkbox" class="capacity-check" value="128" />
+              128GB</label
+            >
+            <label
+              ><input type="checkbox" class="capacity-check" value="256" />
+              256GB</label
+            >
+            <label
+              ><input type="checkbox" class="capacity-check" value="512" />
+              512GB</label
+            >
+          </div>
+
+          <button class="apply-filter-btn">Áp dụng bộ lọc</button>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-line"></div>
+
+      <div class="footer-container">
+        <section class="footer-about">
+          <h2>Technova</h2>
+
+          <p>
+            Đồng hành cùng bạn trên hành trình khám phá và trải nghiệm những sản
+            phẩm công nghệ chính hãng, chất lượng và xu hướng mới nhất.
+          </p>
+
+          <div class="footer-address">
+            <span>📍</span>
+            <p>
+              Tòa nhà 43C, 123 Đường Cách Mạng Tháng 8, Quận Bình Thủy, Thành
+              phố Cần Thơ
+            </p>
+          </div>
+        </section>
+
+        <section class="footer-column">
+          <h3>Tổng đài hỗ trợ</h3>
+
+          <a href="tel:19001987">☎ 1900 1987</a>
+          <a href="tel:0901068175">🎧 0901068175</a>
+          <a href="mailto:support@technova.com">✉ support@technova.com</a>
+        </section>
+
+        <section class="footer-column">
+          <h3>Chính sách</h3>
+
+          <a href="#">Chính sách bảo mật</a>
+          <a href="#">Chính sách đổi trả</a>
+          <a href="#">Chính sách vận chuyển</a>
+          <a href="#">Điều khoản & dịch vụ</a>
+        </section>
+
+        <section class="footer-column">
+          <h3>Kết nối với Technova</h3>
+
+          <div class="footer-social">
+            <a href="https://www.facebook.com/hungphat.0122" target="_blank">
+              <img
+                src="../images/facebook.png"
+                alt="https://www.facebook.com/hungphat.0122"
+              />
+            </a>
+            <a href="https://zalo.me/0901068175" target="_blank">
+              <img src="../images/zalo.png" alt="https://zalo.me/0901068175" />
+            </a>
+            <a href="https://www.tiktok.com/@hungphat2211" target="_blank">
+              <img
+                src="../images/tiktok.webp"
+                alt="https://www.tiktok.com/@hungphat2211"
+              />
+            </a>
+          </div>
+
+          <form class="newsletter">
+            <label for="email">Đăng ký nhận bản tin</label>
+
+            <div class="newsletter-box">
+              <input id="email" type="email" placeholder="Email của bạn" />
+              <button type="submit">➜</button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 TECHNOVA. ALL RIGHTS RESERVED. TECHNOLOGY FOR MODERN LIFE.
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>
